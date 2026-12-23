@@ -11,11 +11,11 @@ class Sup < Formula
 
   on_macos do
     on_arm do
-      url "https://usesup.dev/releases/v0.1.6/sup-v0.1.6-aarch64-apple-darwin.tar.gz"
+      url "https://api.usesup.dev/v1/downloads/file/releases/v0.1.6/sup-v0.1.6-aarch64-apple-darwin.tar.gz"
       sha256 "00c920ea8106339d419fa707895831cabb56fe952d9bcd2723777498165620e6"
     end
     on_intel do
-      url "https://usesup.dev/releases/v0.1.6/sup-v0.1.6-x86_64-apple-darwin.tar.gz"
+      url "https://api.usesup.dev/v1/downloads/file/releases/v0.1.6/sup-v0.1.6-x86_64-apple-darwin.tar.gz"
       sha256 "71e5ccec942744d1efdcecbee7c3b1e80fabb2c6c23c8c4c30a2282a77e7ef30"
     end
   end

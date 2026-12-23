@@ -1,8 +1,8 @@
 cask "sup" do
-  version "0.1.5"
-  sha256 "add03e181613214719800546809168f09c040063dcbc3553308c602d0675fb76"
+  version "0.1.6"
+  sha256 "2132db6c3a0b99431ffbff815ac7b7b75c0444d39fe24302e08b48c63b9a585e"
 
-  url "https://usesup.dev/releases/v#{version}/sup-v#{version}-macos-universal.zip"
+  url "https://api.usesup.dev/v1/downloads/file/releases/v#{version}/sup-v#{version}-macos-universal.zip"
   name "Sup"
   desc "AI-powered terminal automator"
   homepage "https://usesup.dev/"
