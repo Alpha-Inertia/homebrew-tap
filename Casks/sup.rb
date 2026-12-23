@@ -1,6 +1,6 @@
 cask "sup" do
-  version "0.1.4"
-  sha256 "a6066d9a2e075ca070a108b22ba3c051c0ed0afaa6da2996953c80a8978217c8"
+  version "0.1.5"
+  sha256 "add03e181613214719800546809168f09c040063dcbc3553308c602d0675fb76"
 
   url "https://usesup.dev/releases/v#{version}/sup-v#{version}-macos-universal.zip"
   name "Sup"
