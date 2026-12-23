@@ -4,19 +4,19 @@
 class Sup < Formula
   desc "Fast, AI-powered terminal for macOS"
   homepage "https://usesup.dev"
-  version "0.1.2"
+  version "0.1.3"
   license "Proprietary"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://usesup.dev/releases/v0.1.2/sup-v0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "621b2d24225d39e221da34dfef20906df04388e016ae0d727382e48a9d83616f"
+      url "https://usesup.dev/releases/v0.1.3/sup-v0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "573b3ff4999e47a781df75e3eb05e70e9e7e7ce569ef9485a0068f0cd7a214b5"
     end
     on_intel do
-      url "https://usesup.dev/releases/v0.1.2/sup-v0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "22601a6eb31aeda96220196679d6c17f8de4137617e45ff416d6ff9fbe5c23ca"
+      url "https://usesup.dev/releases/v0.1.3/sup-v0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "8d80c4b62dcf7edebd346828ad01991e979c4078612a614711309bd79058bdc2"
     end
   end
 
